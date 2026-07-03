@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Comunigo3" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/color_purple_primary</item>
+        <item name="colorPrimaryVariant">@color/color_purple_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/color_purple_light</item>
+        <item name="colorSecondaryVariant">@color/color_purple_primary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <!-- Dark Mode Background colors -->
+        <item name="android:colorBackground">@color/color_black_dark</item>
+        <item name="colorSurface">@color/color_grey_dark</item>
+        <item name="android:textColorPrimary">@color/white</item>
+        <item name="android:textColorSecondary">@color/color_grey_light</item>
+    </style>
+</resources>

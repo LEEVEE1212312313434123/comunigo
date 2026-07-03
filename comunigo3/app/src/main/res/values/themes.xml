@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Comunigo3" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/color_purple_primary</item>
+        <item name="colorPrimaryVariant">@color/color_purple_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/color_purple_light</item>
+        <item name="colorSecondaryVariant">@color/color_purple_primary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <!-- Background colors -->
+        <item name="android:colorBackground">@color/white</item>
+        <item name="colorSurface">@color/white</item>
+    </style>
+
+    <style name="Theme.Comunigo3.Custom" parent="Theme.Comunigo3">
+        <item name="android:colorBackground">@color/color_lavender</item>
+        <item name="colorSurface">@color/color_lavender</item>
+    </style>
+
+    <!-- Common style for SOS / Emergency floating action buttons -->
+    <style name="Widget.Comunigo.EmergencyFab" parent="Widget.MaterialComponents.FloatingActionButton">
+        <item name="backgroundTint">@color/red_600</item>
+        <item name="tint">@color/white</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_margin">24dp</item>
+    </style>
+
+    <!-- Common style for Primary Material Buttons -->
+    <style name="Widget.Comunigo.Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">?attr/colorPrimary</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <!-- Common style for Secondary/Outlined Material Buttons -->
+    <style name="Widget.Comunigo.Button.Secondary" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">?attr/colorPrimary</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="android:textColor">?attr/colorPrimary</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+</resources>

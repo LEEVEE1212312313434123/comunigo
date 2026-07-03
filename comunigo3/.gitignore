@@ -1,0 +1,27 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Build Folders
+app/build/
+
+# Keystore and Keys
+*.jks
+*.keystore
+key.properties
+keystore.properties
+
+# Google Services Config (opcional si es open source, pero recomendado si tienes tu BD ligada directamente)
+google-services.json

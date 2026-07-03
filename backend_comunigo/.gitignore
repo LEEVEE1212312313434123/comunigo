@@ -1,0 +1,8 @@
+/vendor/
+/logs/
+*.log
+.env
+.idea/
+.vscode/
+*.sqlite
+*.db
